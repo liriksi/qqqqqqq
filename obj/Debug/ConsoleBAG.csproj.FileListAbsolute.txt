@@ -1,0 +1,8 @@
+C:\Users\Public\22ит Маренюк Хлопотов\ConsoleBAG\bin\Debug\ConsoleBAG.exe.config
+C:\Users\Public\22ит Маренюк Хлопотов\ConsoleBAG\bin\Debug\ConsoleBAG.exe
+C:\Users\Public\22ит Маренюк Хлопотов\ConsoleBAG\bin\Debug\ConsoleBAG.pdb
+C:\Users\Public\22ит Маренюк Хлопотов\ConsoleBAG\obj\Debug\ConsoleBAG.csproj.AssemblyReference.cache
+C:\Users\Public\22ит Маренюк Хлопотов\ConsoleBAG\obj\Debug\ConsoleBAG.csproj.SuggestedBindingRedirects.cache
+C:\Users\Public\22ит Маренюк Хлопотов\ConsoleBAG\obj\Debug\ConsoleBAG.csproj.CoreCompileInputs.cache
+C:\Users\Public\22ит Маренюк Хлопотов\ConsoleBAG\obj\Debug\ConsoleBAG.exe
+C:\Users\Public\22ит Маренюк Хлопотов\ConsoleBAG\obj\Debug\ConsoleBAG.pdb
