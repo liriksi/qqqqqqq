@@ -67,7 +67,12 @@ namespace ConsoleBAG
             //[a=5.25; b=15.86]
             //число =a+Датчик(b -a + 1)
             percent = 5.25 + random.NextDouble() * (15.86 - 5.25 + 1);
-            Console.WriteLine("Вам назначен банковский годовой процент = {0:N2} ", percent);
+            Console.WriteLine("Вам назначен банковский годовой процент = {0:N2  } ", percent);
+
+            //Оформление консоли 
+            Console.Title = "Банковская задача";
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.BackgroundColor = ConsoleColor.Red;
 
             //Банковские расчеты
             summaInDay = percent / 100 / 365 * summa; // Доход одного дня
