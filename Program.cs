@@ -72,7 +72,7 @@ namespace ConsoleBAG
             //Оформление консоли 
             Console.Title = "Банковская задача";
             Console.ForegroundColor = ConsoleColor.Green;
-            Console.BackgroundColor = ConsoleColor.Red;
+            Console.BackgroundColor = ConsoleColor.Black;
 
             //Банковские расчеты
             summaInDay = percent / 100 / 365 * summa; // Доход одного дня
